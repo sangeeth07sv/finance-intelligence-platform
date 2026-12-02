@@ -1,0 +1,1 @@
+{"name": "finance-intelligence-platform", "private": true, "scripts": {"dev": "next dev", "build": "next build"}, "dependencies": {"next": "16.4.6", "react": "19.3.0", "react-dom": "19.3.0"}, "devDependencies": {"typescript": "^5", "@types/react": "^19", "@types/node": "^22"}}
